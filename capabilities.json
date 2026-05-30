@@ -1,0 +1,172 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "Vehicle ID",
+      "name": "vehicleId",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Vehicle Type",
+      "name": "vehicleType",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Status",
+      "name": "status",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "From Latitude",
+      "name": "fromLat",
+      "kind": "Grouping",
+      "requiredTypes": [
+        {
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "displayName": "From Longitude",
+      "name": "fromLng",
+      "kind": "Grouping",
+      "requiredTypes": [
+        {
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "displayName": "To Latitude",
+      "name": "toLat",
+      "kind": "Grouping",
+      "requiredTypes": [
+        {
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "displayName": "To Longitude",
+      "name": "toLng",
+      "kind": "Grouping",
+      "requiredTypes": [
+        {
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "displayName": "Current Latitude",
+      "name": "currentLat",
+      "kind": "Grouping",
+      "requiredTypes": [
+        {
+          "numeric": true
+        }
+      ]
+    },
+    {
+      "displayName": "Current Longitude",
+      "name": "currentLng",
+      "kind": "Grouping",
+      "requiredTypes": [
+        {
+          "numeric": true
+        }
+      ]
+    }
+  ],
+  "objects": {},
+  "dataViewMappings": [
+    {
+      "conditions": [
+        {
+          "vehicleId": {
+            "max": 1
+          },
+          "vehicleType": {
+            "max": 1
+          },
+          "status": {
+            "max": 1
+          },
+          "fromLat": {
+            "max": 1
+          },
+          "fromLng": {
+            "max": 1
+          },
+          "toLat": {
+            "max": 1
+          },
+          "toLng": {
+            "max": 1
+          },
+          "currentLat": {
+            "max": 1
+          },
+          "currentLng": {
+            "max": 1
+          }
+        }
+      ],
+      "table": {
+        "rows": {
+          "select": [
+            {
+              "for": {
+                "in": "vehicleId"
+              }
+            },
+            {
+              "for": {
+                "in": "vehicleType"
+              }
+            },
+            {
+              "for": {
+                "in": "status"
+              }
+            },
+            {
+              "for": {
+                "in": "fromLat"
+              }
+            },
+            {
+              "for": {
+                "in": "fromLng"
+              }
+            },
+            {
+              "for": {
+                "in": "toLat"
+              }
+            },
+            {
+              "for": {
+                "in": "toLng"
+              }
+            },
+            {
+              "for": {
+                "in": "currentLat"
+              }
+            },
+            {
+              "for": {
+                "in": "currentLng"
+              }
+            }
+          ],
+          "dataReductionAlgorithm": {
+            "top": {
+              "count": 30000
+            }
+          }
+        }
+      }
+    }
+  ],
+  "privileges": []
+}
