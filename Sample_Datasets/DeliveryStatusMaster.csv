@@ -1,0 +1,4 @@
+StatusID,DeliveryStatus
+1,In Transit
+2,Delivered
+3,Pending

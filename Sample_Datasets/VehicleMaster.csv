@@ -1,0 +1,8 @@
+VehicleID,VehicleName,VehicleType,CapacityKG,TransportMode
+1,Truck Alpha,Roadways,5000,Truck
+2,Truck Beta,Roadways,7000,Truck
+3,Truck Gamma,Roadways,6500,Truck
+4,Ship Oceanic,Waterways,50000,Ship
+5,Ship Neptune,Waterways,70000,Ship
+6,Cargo Air 1,Airways,15000,Plane
+7,Cargo Air 2,Airways,18000,Plane
